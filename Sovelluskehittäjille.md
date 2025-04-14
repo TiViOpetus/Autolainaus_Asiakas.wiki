@@ -42,4 +42,5 @@ Asennusskripti käännetään asennusohjelmaksi joko NSIS-ohjelmassa valitsemall
 
 Asennusskriptiin lisätään funktio, joka mahdollistaa ohjelman suorittamisen asennuksen päätyttyä. Ohjelma antaa koneen kaikille käyttäjille oikeuden päivittää `currentCar.png`-tiedostoa. Oikeus tarvitaan, mikäli sovellus asennetaan suojatuun hakemistoon, kuten `programfiles`.
 
-
+# Asiakkaan erityistoivomukset
+Asiakas halusi painikkeiden ympärille viivan. Sitä ei voi suoraan määritellä Qt Designer-ohjelman asetuksista, vaan se on käsin lisättävä `Style Sheet`-määritykseen. Jos painikkeelle halutaan esim. valkoinen reunaviiva, se määritellään seuraavasti: `border: 5px solid rgb(255, 255 , 255);`. Valmis `border-color` määritys ei muuta reunan väriä.
